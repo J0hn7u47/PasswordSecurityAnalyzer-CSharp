@@ -9,7 +9,31 @@ obj/
 
 # VS Code local settings
 .vscode/
+*.code-workspace
 
-# Temporary files
+# Node.js dependencies
+node_modules/
+
+# Expo generated files
+.expo/
+dist/
+web-build/
+
+# Local environment configuration
+.env
+.env.*
+!.env.example
+
+# Temporary and backup files
 *.tmp
 *.log
+*.bak
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Accidental root-level npm lock file
+/package-lock.json
+# Local AI development instructions
+/PasswordSecurityAnalyzerMobile/AGENTS.md
